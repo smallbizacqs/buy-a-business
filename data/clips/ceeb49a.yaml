@@ -1,0 +1,22 @@
+id: ceeb49a
+leaves: [search-fund-returns]
+facets:
+  speaker_role: investor
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "How do search fund returns compare with venture?"
+view: "Max Artz says search fund deals are cash-flowing and moderately levered (25–40%), so most return 2–4x and roughly one in 10 returns 7–10x, unlike venture's power law."
+creator:
+  name: "Navigating Wealth by Long Angle (Max Artz)"
+  channel: https://www.youtube.com/@NavigatingWealthPodcast
+source:
+  url: https://www.youtube.com/watch?v=es9w9T6eiQQ
+  start: 410
+  end: 453
+  published: 2026-07-08
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

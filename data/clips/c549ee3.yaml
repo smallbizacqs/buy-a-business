@@ -1,0 +1,22 @@
+id: c549ee3
+leaves: [multiple-arbitrage]
+facets:
+  speaker_role: investor
+  sells_services: "no"
+  format: worked-numbers
+  audience: buyer
+  geography: us
+title: "How can buying small and growing past PE's size floor multiply value?"
+view: "A speaker at UB's Center for Entrepreneurial Leadership argues private equity won't look at businesses under about $1M of EBITDA, so growing a 2–3x purchase past that line can earn a 7–10x exit multiple. Compare the investor view that a deal model should assume the same multiple in and out."
+creator:
+  name: "UB Center for Entrepreneurial Leadership"
+  channel: https://www.youtube.com/@ubcenterforentrepreneurial2919
+source:
+  url: https://www.youtube.com/watch?v=ZvVjBZ-UQlU
+  start: 2556
+  end: 2593
+  published: 2026-05-04
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

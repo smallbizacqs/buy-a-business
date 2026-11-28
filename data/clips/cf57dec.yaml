@@ -1,0 +1,21 @@
+id: cf57dec
+leaves: [early-red-flags]
+facets:
+  speaker_role: broker
+  sells_services: "no"
+  format: how-to
+  audience: buyer
+title: "How do you spot a revenue spike timed for the sale?"
+view: "An advisor on Acquire Weekly says a revenue jump in the three months before listing is a classic sign of timing manipulation; they compare the trailing three months with the trailing twelve and walk if the curves don't reconcile."
+creator:
+  name: "Acquire Weekly"
+  channel: https://www.youtube.com/@acquireweeklycommunity
+source:
+  url: https://www.youtube.com/watch?v=4NucFmbKLtI
+  start: 460
+  end: 488
+  published: 2026-05-24
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

@@ -1,0 +1,22 @@
+id: cffca98
+leaves: [announce-to-employees]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: us
+title: "How should the sale be announced to employees?"
+view: "A first-time SBA buyer describes the seller introducing him to the team and framing the change as growth for everyone, which settled the staff and the buyer alike."
+creator:
+  name: "SBA University"
+  channel: https://www.youtube.com/@SBAUniversity
+source:
+  url: https://www.youtube.com/watch?v=aVjmwl1dlTY
+  start: 1798
+  end: 1829
+  published: 2026-06-02
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

@@ -1,0 +1,22 @@
+id: ca656e1
+leaves: [asking-price-gap]
+facets:
+  speaker_role: coach-course
+  sells_services: "no"
+  format: how-to
+  audience: buyer
+  geography: us
+title: "How do you bridge a seller's unrealistic asking price?"
+view: "Acquisition Lab suggests offering to pay for an independent valuation the seller chooses, and mapping out what the asking price would do to the business. The claim that an inflated price kills the business is asserted more than explained."
+creator:
+  name: "Acquisition Lab"
+  channel: https://www.youtube.com/@AcquisitionLab
+source:
+  url: https://www.youtube.com/watch?v=9XJuk035o8M
+  start: 3120
+  end: 3176
+  published: 2026-05-08
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

@@ -1,0 +1,22 @@
+id: cc786ee
+leaves: [value-creation]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: worked-numbers
+  audience: buyer
+  geography: us
+title: "How do small operating changes create value after buying?"
+view: "Sam Silverman describes replacing $5,000–5,500-a-day traffic control subcontracting with two in-house crews for under $2,000 a day, and argues repeated small changes like this create meaningful value."
+creator:
+  name: "Sam Silverman"
+  channel: https://www.youtube.com/@SamSilvermanOfficial
+source:
+  url: https://www.youtube.com/watch?v=JDiZJYsQgF8
+  start: 1391
+  end: 1434
+  published: 2026-06-02
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

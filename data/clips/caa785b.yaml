@@ -1,0 +1,22 @@
+id: caa785b
+leaves: [buy-vs-start]
+facets:
+  speaker_role: investor
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "Why buy a business instead of starting one?"
+view: "Walker Deibel compares startups to ground-up development and acquisitions to buying and improving existing buildings, which is most of what real estate investors do. That is the idea behind Buy Then Build."
+creator:
+  name: "Darius Mirshahzadeh (Walker Deibel)"
+  channel: https://www.youtube.com/@Thegreatnessmachine
+source:
+  url: https://www.youtube.com/watch?v=AKE-710SdA4
+  start: 527
+  end: 552
+  published: 2026-05-13
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

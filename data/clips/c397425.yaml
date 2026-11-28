@@ -1,0 +1,22 @@
+id: c397425
+leaves: [owner-take-home]
+facets:
+  speaker_role: lender
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "What happens to most SBA-financed buyers?"
+view: "A guest on Defenders of Business Value estimates that of 10 SBA-financed buyers, one or two do very well, two fail, and the rest spend about 10 years paying down debt on $75–100K of income with no capital to grow. An estimate, not data."
+creator:
+  name: "Defenders of Business Value Podcast"
+  channel: https://www.youtube.com/@defendersofbusinessvalue
+source:
+  url: https://www.youtube.com/watch?v=mpZWIu-UjUI
+  start: 1751
+  end: 1821
+  published: 2026-05-27
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

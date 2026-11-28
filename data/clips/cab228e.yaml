@@ -1,0 +1,22 @@
+id: cab228e
+leaves: [integration]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: us
+title: "Should acquired companies keep their own software?"
+view: "A roll-up operator on the ServiceTitan podcast let early acquisitions keep their own technology; once operations were centralized, four tech stacks made booking a lead unworkable. Contrast the advice to change nothing right after closing."
+creator:
+  name: "ServiceTitan"
+  channel: https://www.youtube.com/@Servicetitan
+source:
+  url: https://www.youtube.com/watch?v=dK3Hsg-fL3k
+  start: 1401
+  end: 1435
+  published: 2026-05-19
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

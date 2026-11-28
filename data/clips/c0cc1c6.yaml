@@ -1,0 +1,22 @@
+id: c0cc1c6
+leaves: [career-switch]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: us
+title: "What changes when an engineer becomes a small business CEO?"
+view: "Jay Steele, a search fund CEO from a Navy engineering background, says the job is less about the right answer than confident, supported decisions made quickly, separating reversible two-way doors from one-way doors."
+creator:
+  name: "Reframe Fix (search fund CEO Jay Steele)"
+  channel: https://www.youtube.com/@ReframeFix
+source:
+  url: https://www.youtube.com/watch?v=dHb9Fox2XYI
+  start: 690
+  end: 738
+  published: 2026-05-06
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

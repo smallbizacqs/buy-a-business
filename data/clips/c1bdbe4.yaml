@@ -1,0 +1,22 @@
+id: c1bdbe4
+leaves: [customer-retention]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: canada
+title: "How do you keep customers after the founder leaves?"
+view: "An insurance brokerage acquirer says client loyalty to the departing founder can work against a buyer, so during each acquisition they are present in the town every day: coffee row, concerts, recitals and hockey games."
+creator:
+  name: "Flashgrowth"
+  channel: https://www.youtube.com/@Flashgrowthmedia
+source:
+  url: https://www.youtube.com/watch?v=_t5cL3OClqo
+  start: 1546
+  end: 1583
+  published: 2026-05-07
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

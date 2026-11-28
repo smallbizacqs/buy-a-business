@@ -1,0 +1,22 @@
+id: c4e5ed0
+leaves: [seller-wont-let-go]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: us
+title: "Should the seller stay on after the sale?"
+view: "An insurance brokerage buyer kept the seller on through an earn-out to learn the business, but the seller expected to stay in charge, and the overlap caused friction when changes had to be made."
+creator:
+  name: "Oberle Risk Strategies"
+  channel: https://www.youtube.com/@OberleRiskStrategies
+source:
+  url: https://www.youtube.com/watch?v=r2tPtzUkQg8
+  start: 1064
+  end: 1111
+  published: 2026-06-29
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

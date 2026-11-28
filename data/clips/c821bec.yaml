@@ -1,0 +1,22 @@
+id: c821bec
+leaves: [deal-size]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "Is a bigger business actually safer to buy?"
+view: "A buyer on Acquisition Lab argues a default ruins you at $500K or $1.5M of SDE alike, while a larger business with more customers and team members withstands revenue drops better, so the worst case is the same and the upside larger."
+creator:
+  name: "Acquisition Lab"
+  channel: https://www.youtube.com/@AcquisitionLab
+source:
+  url: https://www.youtube.com/watch?v=rZkoTsCFGXw
+  start: 1197
+  end: 1243
+  published: 2026-05-19
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

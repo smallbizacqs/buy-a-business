@@ -1,0 +1,21 @@
+id: c63c6f2
+leaves: [post-close-failure]
+facets:
+  speaker_role: consultant
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+title: "Why do acquisitions lose revenue after closing?"
+view: "Anirvan Sen says the first thing that goes wrong after closing is revenue erosion as seller-side people and good salespeople leave, so protecting revenue should outrank every synergy plan."
+creator:
+  name: "The Wealthy Entrepreneur (Anirvan Sen)"
+  channel: https://www.youtube.com/@wealthyentrepreneurofficial
+source:
+  url: https://www.youtube.com/watch?v=0Cml7OKv67A
+  start: 1002
+  end: 1044
+  published: 2026-05-05
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

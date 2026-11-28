@@ -1,0 +1,22 @@
+id: cdcd3de
+leaves: [define-buy-box]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: how-to
+  audience: buyer
+  geography: us
+title: "What goes in a small business buy box?"
+view: "Dr. Chiagozie Fawole screens for revenue over $1M, 10 or more employees, at least a 25% profit margin, 10+ years in business and a manager or operator in place. A consensus list, given without the reasons behind each line."
+creator:
+  name: "Physicians and Properties (Dr. Chiagozie Fawole)"
+  channel: https://www.youtube.com/@physiciansandproperties
+source:
+  url: https://www.youtube.com/watch?v=CJkS5mzwBxQ
+  start: 0
+  end: 26
+  published: 2026-05-06
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

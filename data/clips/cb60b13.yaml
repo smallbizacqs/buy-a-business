@@ -1,0 +1,22 @@
+id: cb60b13
+leaves: [resilient-businesses]
+facets:
+  speaker_role: consultant
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: uk
+title: "Why are trades hard for AI to replace?"
+view: "John Dunaway argues AI can help a trades business with reporting, scheduling and estimating, but can't replace the skilled work itself, which is why buyers have piled into HVAC and similar trades."
+creator:
+  name: "The Acquisition Collective (John Dunaway)"
+  channel: https://www.youtube.com/@TheAcquisitionCollective
+source:
+  url: https://www.youtube.com/watch?v=6y232dsBIls
+  start: 2596
+  end: 2630
+  published: 2026-05-03
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-27

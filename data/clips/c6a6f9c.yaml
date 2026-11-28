@@ -1,0 +1,22 @@
+id: c6a6f9c
+leaves: [wip-backlog]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: us
+title: "Why does working capital catch contractor buyers off guard?"
+view: "Sam Silverman, who left Deloitte to buy paving companies, says he underestimated working capital: materials are bought up front, customers pay 30–60 days later, and work-in-progress tracking is how you know your costs and profit mid-job."
+creator:
+  name: "Sam Silverman"
+  channel: https://www.youtube.com/@SamSilvermanOfficial
+source:
+  url: https://www.youtube.com/watch?v=AzijNDQV-Wc
+  start: 1690
+  end: 1724
+  published: 2026-05-06
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

@@ -1,0 +1,22 @@
+id: c56af1c
+leaves: [deal-model]
+facets:
+  speaker_role: coach-course
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "Should a deal model assume multiple expansion?"
+view: "Acquisition Lab says investors treat a pitch built on buying at 3x and selling at 5x as a red flag and model the same multiple in and out. Contrast the view that growing past private equity's size floor reliably earns a higher multiple."
+creator:
+  name: "Acquisition Lab"
+  channel: https://www.youtube.com/@AcquisitionLab
+source:
+  url: https://www.youtube.com/watch?v=QIFvXlWChvw
+  start: 2237
+  end: 2263
+  published: 2026-05-15
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28
