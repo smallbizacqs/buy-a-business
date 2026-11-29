@@ -1,0 +1,22 @@
+id: cfd965e
+leaves: [fraud-misstatement]
+facets:
+  speaker_role: cpa-qoe
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: us
+title: "How can a seller make margins look better than they are?"
+view: "Jared Johnson describes a seller who bought inventory on a personal card so cost of goods sold was understated; at the true margin the business couldn't service its acquisition debt."
+creator:
+  name: "The Add-Back (Jared Johnson)"
+  channel: https://www.youtube.com/@TheAddBack
+source:
+  url: https://www.youtube.com/watch?v=6i3dIJ8Jcm8
+  start: 1469
+  end: 1500
+  published: 2026-10-09
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

@@ -1,0 +1,22 @@
+id: c0aec11
+leaves: [searcher-economics]
+facets:
+  speaker_role: investor
+  sells_services: "no"
+  format: how-to
+  audience: buyer
+  geography: us
+title: "How much equity does a searcher end up with?"
+view: "A guest explains that traditional and platform search funds typically give the searcher about 25% of common equity vesting in three tranches (acquisition, time and return hurdles), while self-funded searchers using SBA and seller financing can own far more."
+creator:
+  name: "The Turn: Blue Collar to Billions"
+  channel: https://www.youtube.com/@theturnbyiconicfounders
+source:
+  url: https://www.youtube.com/watch?v=3dzvgycrbUU
+  start: 838
+  end: 890
+  published: 2026-10-20
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

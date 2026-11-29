@@ -1,0 +1,22 @@
+id: c9a558d
+leaves: [what-multiple]
+facets:
+  speaker_role: investor
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "What multiple do marketing agencies sell for?"
+view: "A buyer who has done dozens of agency acquisitions says multiples for $1.5–5M revenue agencies have dropped from around 4–4.5x EBITDA to around 3x in recent years. One buyer's market read."
+creator:
+  name: "$100M Exits - w/ Jason Kirby"
+  channel: https://www.youtube.com/@jason-kirby
+source:
+  url: https://www.youtube.com/watch?v=WISnrzgqLY8
+  start: 456
+  end: 483
+  published: 2026-09-25
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

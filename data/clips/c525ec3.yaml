@@ -1,0 +1,23 @@
+id: c525ec3
+leaves: [sba-qoe-3m-rule]
+facets:
+  speaker_role: broker
+  sells_services: "no"
+  format: rule-change
+  audience: buyer
+  rules_regime: sba-sop-50-10-8-1
+  geography: us
+title: "When does the SBA require a quality of earnings report?"
+view: "Broker Seth Rudin explains that the requirement turns on a purchase price of $3M or more, not the loan size, so a deal with a large seller note and a small SBA loan still needs a QoE. Check the SBA SOP in force."
+creator:
+  name: "Seth Rudin (broker Seth Rudin)"
+  channel: https://www.youtube.com/@SethRudinDealmaker
+source:
+  url: https://www.youtube.com/watch?v=82LRckgH_EU
+  start: 825
+  end: 870
+  published: 2026-09-29
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

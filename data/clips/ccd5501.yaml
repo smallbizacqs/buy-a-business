@@ -1,0 +1,21 @@
+id: ccd5501
+leaves: [buy-vs-start]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+title: "Why buy a business instead of starting one?"
+view: "A former plumber explains that after two failed startups he decided to buy businesses already past the early failure stage, bought three from 2014 to 2016, and replaced his income with the first two."
+creator:
+  name: "Before You Buy or Sell a Business Podcast"
+  channel: https://www.youtube.com/@beforeyoubuyorsellabusiness
+source:
+  url: https://www.youtube.com/watch?v=ToBU7dy1B0k
+  start: 112
+  end: 156
+  published: 2026-10-06
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29
