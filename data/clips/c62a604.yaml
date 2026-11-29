@@ -1,0 +1,22 @@
+id: c62a604
+leaves: [owner-replacement-cost]
+facets:
+  speaker_role: coach-course
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: uk
+title: "Should the owner's salary be added back?"
+view: "A UK buyer says most broker listings she sees add the director's salary back into adjusted EBITDA even when the director is essential, overstating profit because a replacement must be paid."
+creator:
+  name: "Deal Diaries with Kate Chichi"
+  channel: https://www.youtube.com/@dealdiaries_katechichi
+source:
+  url: https://www.youtube.com/watch?v=biwBlc0Gl60
+  start: 2496
+  end: 2525
+  published: 2026-09-08
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

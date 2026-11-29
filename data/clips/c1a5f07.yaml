@@ -1,0 +1,22 @@
+id: c1a5f07
+leaves: [deal-killers]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: us
+title: "What can diligence find that the financials hide?"
+view: "A searcher at an iHub ETA event walks through a Nevada flooring business showing 25% margins on paper, where diligence found $66K a year of owner cash keeping it afloat, heavy key-person dependence and a small local market."
+creator:
+  name: "The iHub of Utah"
+  channel: https://www.youtube.com/@ihubutah
+source:
+  url: https://www.youtube.com/watch?v=tjE50YNGfns
+  start: 3310
+  end: 3354
+  published: 2026-06-26
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

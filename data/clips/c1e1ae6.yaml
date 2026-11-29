@@ -1,0 +1,22 @@
+id: c1e1ae6
+leaves: [owner-take-home]
+facets:
+  speaker_role: investor
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "How much can you pay yourself after buying a small business?"
+view: "Sequoya Borgman cautions that at $1–1.5M of EBITDA, debt service, reinvestment and CapEx leave little owner pay in the first years, which is why such businesses are often SBA-financed lifestyle purchases."
+creator:
+  name: "M&A Launchpad (Sequoya Borgman)"
+  channel: https://www.youtube.com/@MALaunchpad
+source:
+  url: https://www.youtube.com/watch?v=9WKlpDV8vRI
+  start: 748
+  end: 790
+  published: 2026-06-25
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

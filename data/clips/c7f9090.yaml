@@ -1,0 +1,22 @@
+id: c7f9090
+leaves: [escrow-holdback]
+facets:
+  speaker_role: broker
+  sells_services: "no"
+  format: how-to
+  audience: buyer
+  geography: us
+title: "When should part of the price be held back?"
+view: "A practice broker suggests holdbacks only for very large clients whose loss would materially hurt the buyer, and usually only for a few months until the client has transitioned, not years."
+creator:
+  name: "AJAGProfessionalDev"
+  channel: https://www.youtube.com/@AJAGProfessionalDev
+source:
+  url: https://www.youtube.com/watch?v=uI_HaGwZF4E
+  start: 3250
+  end: 3288
+  published: 2026-08-04
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

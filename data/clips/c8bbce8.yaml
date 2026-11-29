@@ -1,0 +1,22 @@
+id: c8bbce8
+leaves: [dscr]
+facets:
+  speaker_role: lender
+  sells_services: "no"
+  format: how-to
+  audience: buyer
+  geography: us
+title: "How do lenders calculate debt service coverage?"
+view: "Covington Carlson explains DSCR as net operating income less required officer compensation, divided by total annual debt; 1.0 breaks even, banks look for 1.25, and the cushion above it funds reinvestment or distributions."
+creator:
+  name: "AgencyFocus & Business Refocused (Covington Carlson)"
+  channel: https://www.youtube.com/@agencyfocus
+source:
+  url: https://www.youtube.com/watch?v=2PWQFt2lNHs
+  start: 454
+  end: 501
+  published: 2026-08-25
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

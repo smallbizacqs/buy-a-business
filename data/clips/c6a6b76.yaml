@@ -1,0 +1,22 @@
+id: c6a6b76
+leaves: [personal-guarantee]
+facets:
+  speaker_role: investor
+  sells_services: "yes"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "Why do small business loans need a personal guarantee?"
+view: "Jason Hunt says lenders generally need a business with around $2M of EBITDA before lending without a personal guarantee, so most Main Street buyers backstop the loan with their personal assets."
+creator:
+  name: "M&A Launchpad (Jason Hunt)"
+  channel: https://www.youtube.com/@MALaunchpad
+source:
+  url: https://www.youtube.com/watch?v=0uktFJVEPKQ
+  start: 312
+  end: 353
+  published: 2026-09-10
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

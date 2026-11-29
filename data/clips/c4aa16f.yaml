@@ -1,0 +1,23 @@
+id: c4aa16f
+leaves: [equity-injection]
+facets:
+  speaker_role: lender
+  sells_services: "yes"
+  format: how-to
+  audience: buyer
+  rules_regime: sba-sop-50-10-8-1
+  geography: us
+title: "How much equity does an SBA acquisition loan need?"
+view: "An SBA loan specialist explains the 10% minimum equity injection for acquisitions, with a seller note covering up to half of it and gifts or investors as other sources. Under current rules the seller note must be on full standby; check the SOP in force."
+creator:
+  name: "My SBA Loan Pro Podcast"
+  channel: https://www.youtube.com/@mysbapro
+source:
+  url: https://www.youtube.com/watch?v=v40FCXei0Ig
+  start: 1520
+  end: 1557
+  published: 2026-08-26
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

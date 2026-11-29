@@ -1,0 +1,21 @@
+id: c2fcf60
+leaves: [owner-dependence]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+title: "Why can't you sell a business that depends on you?"
+view: "Ben Marcilhacy tells solo clinic owners that a one-person operation earning about $10K is closer to a job than a sellable business, and that systems which run without the owner are what create value."
+creator:
+  name: "The Found & Funded Podcast (Ben Marcilhacy)"
+  channel: https://www.youtube.com/@TheFoundandFundedPodcast
+source:
+  url: https://www.youtube.com/watch?v=sPxpWvv9ho0
+  start: 2365
+  end: 2401
+  published: 2026-07-22
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

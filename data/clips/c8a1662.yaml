@@ -1,0 +1,22 @@
+id: c8a1662
+leaves: [failure-stories]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: us
+title: "What happens if an acquisition fails?"
+view: "Jed Morris describes closing an acquisition in October 2023, bankruptcy by June 2024, litigation over his personal guarantee, the sale of his home and living with family while rebuilding."
+creator:
+  name: "Jed Morris"
+  channel: https://www.youtube.com/@jedbmorris
+source:
+  url: https://www.youtube.com/watch?v=MiloWMk_s3k
+  start: 122
+  end: 172
+  published: 2026-09-16
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

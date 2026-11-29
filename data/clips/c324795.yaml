@@ -1,0 +1,22 @@
+id: c324795
+leaves: [rollover-equity]
+facets:
+  speaker_role: lender
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "Why do lenders want the seller to roll over equity?"
+view: "Michael Sarner of Capital Southwest says requiring seller rollover tests whether the seller believes in the business; an owner who refuses to roll anything signals doubt, and that is a deal breaker for his firm."
+creator:
+  name: "The Private Equity Show (Michael Sarner of Capital Southwest)"
+  channel: https://www.youtube.com/@theprivateequityshow
+source:
+  url: https://www.youtube.com/watch?v=KhvrEKucO28
+  start: 3083
+  end: 3123
+  published: 2026-08-22
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

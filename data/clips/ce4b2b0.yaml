@@ -1,0 +1,22 @@
+id: ce4b2b0
+leaves: [price-vs-terms]
+facets:
+  speaker_role: investor
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: uk
+title: "Does deal structure matter more than price?"
+view: "A UK acquirer from Opulentia Capital argues payment timing, working capital protections, warranties, security and financing terms often move a deal's economics more than the last few hundred thousand of price."
+creator:
+  name: "Buy Build Sell"
+  channel: https://www.youtube.com/@BuyBuildSell
+source:
+  url: https://www.youtube.com/watch?v=sV9nY3YdL3o
+  start: 2229
+  end: 2266
+  published: 2026-08-19
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

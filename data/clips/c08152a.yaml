@@ -1,0 +1,22 @@
+id: c08152a
+leaves: [value-drivers]
+facets:
+  speaker_role: broker
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "How do profit margins affect the multiple?"
+view: "A practice broker on AJAG's podcast looks for at least 40% owner cash flow (net profit plus owner salary and add-backs) in accounting practices; 55–60% supports a higher multiple, while a 35% practice can't carry a loan at a premium price unless a buyer values it for what it will be to them."
+creator:
+  name: "AJAGProfessionalDev"
+  channel: https://www.youtube.com/@AJAGProfessionalDev
+source:
+  url: https://www.youtube.com/watch?v=uI_HaGwZF4E
+  start: 1749
+  end: 1805
+  published: 2026-08-04
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

@@ -1,0 +1,23 @@
+id: c56fb5f
+leaves: [personal-guarantee]
+facets:
+  speaker_role: lender
+  sells_services: "no"
+  format: how-to
+  audience: buyer
+  rules_regime: sba-sop-50-10-8-1
+  geography: us
+title: "Who has to personally guarantee an SBA loan?"
+view: "A lender from Central Bank says owners of 20% or more must personally guarantee SBA loans, that combined family holdings can trigger the requirement, and that some owner always guarantees. Check the current SBA SOP."
+creator:
+  name: "Journey to Business Ownership"
+  channel: https://www.youtube.com/@JourneytoBusinessOwnership
+source:
+  url: https://www.youtube.com/watch?v=dGxolvd_EW4
+  start: 845
+  end: 880
+  published: 2026-06-18
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28

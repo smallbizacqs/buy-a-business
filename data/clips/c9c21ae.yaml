@@ -1,0 +1,22 @@
+id: c9c21ae
+leaves: [qoe-need]
+facets:
+  speaker_role: cpa-qoe
+  sells_services: "yes"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "Do you need a quality of earnings report?"
+view: "A Q of E provider says roughly half the deals they review are killed by the quality of earnings work, and urges buyers to treat it as protection rather than a box ticked for the lender."
+creator:
+  name: "Before You Buy or Sell a Business Podcast"
+  channel: https://www.youtube.com/@beforeyoubuyorsellabusiness
+source:
+  url: https://www.youtube.com/watch?v=uSpvojSWK-c
+  start: 288
+  end: 315
+  published: 2026-09-22
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-28
