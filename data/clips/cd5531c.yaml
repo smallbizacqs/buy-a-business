@@ -1,0 +1,22 @@
+id: cd5531c
+leaves: [lender-declines]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: uk
+title: "What should you do when a lender declines your deal?"
+view: "Dominic Sutton recalls switching banks after his lender declined his acquisition and says, in hindsight, a decline is a reason to re-examine the numbers."
+creator:
+  name: "Scaling Secretss (Dominic Sutton)"
+  channel: https://www.youtube.com/@ScalingSecretss
+source:
+  url: https://www.youtube.com/watch?v=wO9aVl9ZCiE
+  start: 1385
+  end: 1406
+  published: 2026-11-14
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

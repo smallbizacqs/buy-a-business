@@ -1,0 +1,22 @@
+id: ca6ad88
+leaves: [conventional-vs-sba]
+facets:
+  speaker_role: broker
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "Should you use an SBA loan or a conventional loan?"
+view: "Broker Owen Nieberg relays a lender panel's advice: when a buyer can collateralize a conventional commercial loan, it typically beats SBA on rate and fees. Rates change; check current terms."
+creator:
+  name: "Rocky Mountain Business Advisors (Owen Nieberg)"
+  channel: https://www.youtube.com/@rockymountainbusinessadvis3303
+source:
+  url: https://www.youtube.com/watch?v=iNc7N4Ur46E
+  start: 2353
+  end: 2403
+  published: 2026-11-05
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

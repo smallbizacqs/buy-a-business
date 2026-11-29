@@ -1,0 +1,22 @@
+id: c052765
+leaves: [price-vs-terms]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: us
+title: "When is it worth paying more for better terms?"
+view: "Barrett Conway explains he accepted a higher multiple, about 5x EBITDA, in exchange for 100% seller financing, putting the financing risk on the founder."
+creator:
+  name: "M&A Launchpad (Barrett Conway)"
+  channel: https://www.youtube.com/@MALaunchpad
+source:
+  url: https://www.youtube.com/watch?v=lZgS0ezZpTc
+  start: 942
+  end: 967
+  published: 2026-11-12
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

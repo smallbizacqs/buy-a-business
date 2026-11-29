@@ -1,0 +1,22 @@
+id: c71ca7b
+leaves: [capex-equipment]
+facets:
+  speaker_role: coach-course
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: us
+title: "How do you spot deferred maintenance before you buy?"
+view: "David C. Barnett describes a laundromat buyer who had to replace nearly all the equipment within three years, spending almost the purchase price again."
+creator:
+  name: "Bootstrapping to Billions (David C. Barnett)"
+  channel: https://www.youtube.com/@BootstrapperNetwork
+source:
+  url: https://www.youtube.com/watch?v=rkjvA8FSeeo
+  start: 514
+  end: 538
+  published: 2026-11-10
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

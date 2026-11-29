@@ -1,0 +1,22 @@
+id: c77f4ac
+leaves: [owner-replacement-cost]
+facets:
+  speaker_role: broker
+  sells_services: "no"
+  format: worked-numbers
+  audience: buyer
+  geography: us
+title: "How much should you budget to replace the owner?"
+view: "A speaker on the Exit Teams podcast explains that buyers replace a below-market owner salary with the true cost of hiring an operator, often $150–200K, which lowers adjusted earnings."
+creator:
+  name: "The Exit Teams® Podcast"
+  channel: https://www.youtube.com/@ExitTeams
+source:
+  url: https://www.youtube.com/watch?v=rbA-U7rUnKY
+  start: 2541
+  end: 2570
+  published: 2026-10-30
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

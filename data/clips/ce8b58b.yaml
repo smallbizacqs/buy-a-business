@@ -1,0 +1,22 @@
+id: ce8b58b
+leaves: [buy-vs-franchise]
+facets:
+  speaker_role: investor
+  sells_services: "no"
+  format: worked-numbers
+  audience: buyer
+  geography: us
+title: "Is buying a franchise better than buying an independent business?"
+view: "Jon Matzner works through how a 6% revenue royalty can consume a quarter to half of a franchisee's profit at typical margins, and argues to judge franchises on target profit rather than revenue growth."
+creator:
+  name: "Jon Matzner"
+  channel: https://www.youtube.com/@Jon_Matzner
+source:
+  url: https://www.youtube.com/watch?v=fCxkYZCtLLY
+  start: 949
+  end: 1012
+  published: 2026-10-29
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

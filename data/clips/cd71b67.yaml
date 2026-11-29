@@ -1,0 +1,22 @@
+id: cd71b67
+leaves: [value-drivers]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: worked-numbers
+  audience: buyer
+  geography: us
+title: "What makes a business worth a higher multiple?"
+view: "A guest explains his strategy of buying owner-dependent companies at about 2x, using an earn-out to keep the owner during transition, then re-rating to about 4x once manager-led."
+creator:
+  name: "Machine Shop Growth Podcast"
+  channel: https://www.youtube.com/@MachineShopGrowthPodcast
+source:
+  url: https://www.youtube.com/watch?v=ULqH-rO89L4
+  start: 874
+  end: 918
+  published: 2026-11-04
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

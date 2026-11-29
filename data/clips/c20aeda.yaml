@@ -1,0 +1,22 @@
+id: c20aeda
+leaves: [integration]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: us
+title: "How much should you change an acquired brand?"
+view: "A junk-removal operator says centralizing the back office worked, but making every acquired brand look identical cost them the local feel customers valued."
+creator:
+  name: "The Future of Junk Podcast with Greg Workmon"
+  channel: https://www.youtube.com/@thefutureofjunk
+source:
+  url: https://www.youtube.com/watch?v=O-Roq-zbzEU
+  start: 340
+  end: 373
+  published: 2026-11-06
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

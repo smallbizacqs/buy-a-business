@@ -1,0 +1,22 @@
+id: c4a79b1
+leaves: [why-listings-dont-sell]
+facets:
+  speaker_role: broker
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "Why don't most listed businesses sell?"
+view: "A speaker on the Exit Teams podcast estimates only about 4% of companies ever sell and says deals often fail over misalignment between buyer and seller rather than financials."
+creator:
+  name: "The Exit Teams® Podcast"
+  channel: https://www.youtube.com/@ExitTeams
+source:
+  url: https://www.youtube.com/watch?v=SovkgtBfL8A
+  start: 552
+  end: 590
+  published: 2026-11-20
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29

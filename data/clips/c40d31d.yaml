@@ -1,0 +1,22 @@
+id: c40d31d
+leaves: [price-vs-terms]
+facets:
+  speaker_role: broker
+  sells_services: "no"
+  format: worked-numbers
+  audience: buyer
+  geography: us
+title: "How does deal structure change the price?"
+view: "Shannon Hay, who has worked on hundreds of CPA firm deals, says an all-cash offer with no seller participation earns about 1x gross revenue, while higher prices require structure such as retention terms."
+creator:
+  name: "What's it Worth (Shannon Hay)"
+  channel: https://www.youtube.com/@jamarcobbdennard
+source:
+  url: https://www.youtube.com/watch?v=kzOODY-6Nc0
+  start: 1412
+  end: 1453
+  published: 2026-10-25
+posts:
+  youtube: null
+  tiktok: null
+added: 2026-11-29
