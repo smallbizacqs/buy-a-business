@@ -22,4 +22,4 @@ sources: [sba-sop-50-10-8-1-qoe-revenue-quality]
 See [revenue quality and churn](/q/revenue-quality-churn) and [customer concentration](/q/customer-concentration).
 
 ## What practitioners say
-- Steven Pivnik describes what he missed in diligence when he bought a gymnastics gym, including talking to customers.[^cc0df6d]
+- Derek Fein describes what he missed in diligence when he bought a gymnastics gym, including talking to customers.[^cc0df6d]
