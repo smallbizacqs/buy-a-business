@@ -1,0 +1,22 @@
+id: c4792d0
+leaves: [what-makes-a-good-target]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "unknown"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "What makes a small business worth buying?"
+view: "An acquirer lists his target criteria: at least eight employees, a long track record through downturns, and low owner dependence."
+creator:
+  name: "The Operating System Show (David Hori)"
+  channel: https://www.youtube.com/@TheOperatingSystemShow
+source:
+  url: https://www.youtube.com/watch?v=q73gwFxrelY
+  start: 143
+  end: 177
+  published: 2026-07-21
+posts:
+  youtube: https://www.youtube.com/watch?v=Dq7tphAfkxc
+  tiktok: https://www.tiktok.com/@smallbizacqs/video/7724138111311023390
+added: 2026-12-10
