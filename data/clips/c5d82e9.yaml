@@ -1,0 +1,22 @@
+id: c5d82e9
+leaves: [customer-concentration]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: story
+  audience: buyer
+  geography: uk
+title: "How much customer concentration is too much?"
+view: "A UK buyer describes buying a company with 80% of revenue from one government contract, which then ended, and what he failed to check."
+creator:
+  name: "James Lamb (Guy Barlett)"
+  channel: https://www.youtube.com/@jameslambuk
+source:
+  url: https://www.youtube.com/watch?v=UMfuCHzZE-I
+  start: 962
+  end: 989
+  published: 2026-06-03
+posts:
+  youtube: https://www.youtube.com/watch?v=MyB86AJNPgQ
+  tiktok: https://www.tiktok.com/@smallbizacqs/video/7724779708168031518
+added: 2026-12-10

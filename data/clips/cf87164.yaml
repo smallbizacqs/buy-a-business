@@ -1,0 +1,23 @@
+id: cf87164
+leaves: [too-many-too-fast]
+facets:
+  industry: distribution
+  speaker_role: searcher-operator
+  sells_services: "unknown"
+  format: story
+  audience: buyer
+  geography: us
+title: "What goes wrong when you buy too much too fast?"
+view: "An operator describes integrating 15 acquisitions in 15 months, where inconsistent product data across inherited warehouses made inventory and cash control hard."
+creator:
+  name: "The Operating System Show (Josh Rosenberg)"
+  channel: https://www.youtube.com/@TheOperatingSystemShow
+source:
+  url: https://www.youtube.com/watch?v=0PryQSDTG_8
+  start: 519
+  end: 556
+  published: 2026-11-17
+posts:
+  youtube: https://www.youtube.com/watch?v=PbnEkPIEVR0
+  tiktok: https://www.tiktok.com/@smallbizacqs/video/7724880254908615966
+added: 2026-12-10
