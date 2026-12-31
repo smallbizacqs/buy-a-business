@@ -1,0 +1,22 @@
+id: ce4e0c1
+leaves: [customer-concentration]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "unknown"
+  format: worked-numbers
+  audience: buyer
+  geography: us
+title: "How much customer concentration is too much?"
+view: "An operator gives a 15% ceiling for any single customer's share of revenue, from a business where seven customers made up $4 million of $7 million."
+creator:
+  name: "The Operating System Show (Tim Thomson)"
+  channel: https://www.youtube.com/@TheOperatingSystemShow
+source:
+  url: https://www.youtube.com/watch?v=eP91RGUMa60
+  start: 1524
+  end: 1554
+  published: 2026-11-19
+posts:
+  youtube: https://www.youtube.com/watch?v=x9xYEXbY6YY
+  tiktok: https://www.tiktok.com/@smallbizacqs/video/7725251226681527582
+added: 2026-12-10

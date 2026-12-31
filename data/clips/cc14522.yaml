@@ -1,0 +1,23 @@
+id: cc14522
+leaves: [stress-test]
+facets:
+  industry: retail
+  speaker_role: consultant
+  sells_services: "unknown"
+  format: worked-numbers
+  audience: buyer
+  geography: us
+title: "How do I stress-test a deal for a downturn?"
+view: "A worked example of operating leverage: a store with 5% margins loses 60% of its profit when sales fall 10%, because rent and payroll stay fixed."
+creator:
+  name: "Profit Logic"
+  channel: https://www.youtube.com/@ProfitLogicTV
+source:
+  url: https://www.youtube.com/watch?v=zXb7dKqG8aU
+  start: 186
+  end: 215
+  published: 2026-10-06
+posts:
+  youtube: https://www.youtube.com/watch?v=pqaXqa429tI
+  tiktok: https://www.tiktok.com/@smallbizacqs/video/7725150855078382879
+added: 2026-12-10
