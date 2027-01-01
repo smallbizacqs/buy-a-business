@@ -1,0 +1,22 @@
+id: c801a99
+leaves: [pe-consolidation]
+facets:
+  speaker_role: investor
+  sells_services: "no"
+  format: opinion
+  audience: buyer
+  geography: us
+title: "Should you buy in an industry private equity is rolling up?"
+view: "Operators argue the question is where an industry sits on the private equity roll-up curve, not whether PE is present."
+creator:
+  name: "Buy Build Exit with Roy Redd & Charles Oglesby"
+  channel: https://www.youtube.com/@BuyBuildExit
+source:
+  url: https://www.youtube.com/watch?v=gkxXOoXUB2w
+  start: 2963
+  end: 2998
+  published: 2026-06-17
+posts:
+  youtube: https://www.youtube.com/watch?v=qtTBxRUFe1o
+  tiktok: https://www.tiktok.com/@smallbizacqs/video/7725459855682637070
+added: 2026-12-10
