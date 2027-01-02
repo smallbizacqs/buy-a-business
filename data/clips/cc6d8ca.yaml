@@ -1,0 +1,22 @@
+id: cc6d8ca
+leaves: [capex-equipment]
+facets:
+  speaker_role: lender
+  sells_services: "yes"
+  format: worked-numbers
+  audience: buyer
+  geography: us
+title: "Should depreciation be added back?"
+view: "A commercial lender warns that adjusted EBITDA on asset-heavy businesses often adds back depreciation with no adjustment for future CapEx."
+creator:
+  name: "Commercial Lending X (Brad Hettich)"
+  channel: https://www.youtube.com/@commerciallendingx661
+source:
+  url: https://www.youtube.com/watch?v=evQz7IeNE-o
+  start: 799
+  end: 846
+  published: 2026-10-27
+posts:
+  youtube: https://www.youtube.com/watch?v=8Z9BmZbzyDE
+  tiktok: https://www.tiktok.com/@smallbizacqs/video/7725993365472415007
+added: 2026-12-10

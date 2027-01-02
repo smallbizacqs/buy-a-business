@@ -1,0 +1,22 @@
+id: ce77624
+leaves: [revenue-based-valuation]
+facets:
+  speaker_role: broker
+  sells_services: "yes"
+  format: worked-numbers
+  audience: buyer
+  geography: us
+title: "How are dental practices valued?"
+view: "A dental-practice adviser explains that practices typically trade at 70-90% of revenue and what moves a practice to either end."
+creator:
+  name: "Dental StartUp Unscripted (Brannon Moncrief)"
+  channel: https://www.youtube.com/@StartUpUnscripted
+source:
+  url: https://www.youtube.com/watch?v=wcnisi0x4IQ
+  start: 737
+  end: 781
+  published: 2026-10-23
+posts:
+  youtube: https://www.youtube.com/watch?v=ElwkLELVBXM
+  tiktok: https://www.tiktok.com/@smallbizacqs/video/7725892849300000014
+added: 2026-12-10

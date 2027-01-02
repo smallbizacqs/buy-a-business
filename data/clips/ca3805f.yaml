@@ -1,0 +1,22 @@
+id: ca3805f
+leaves: [search-budget]
+facets:
+  speaker_role: searcher-operator
+  sells_services: "no"
+  format: worked-numbers
+  audience: buyer
+  geography: australia
+title: "What does a search actually cost?"
+view: "An Australian searcher breaks down a $500,000 search budget: about 15 months of salary, small software costs, and mostly advisor fees during diligence."
+creator:
+  name: "Deals Down Under (Paige Kohalmont)"
+  channel: https://www.youtube.com/@DealsDownUnderPod
+source:
+  url: https://www.youtube.com/watch?v=cxQO1gaJ3OQ
+  start: 1967
+  end: 2006
+  published: 2026-10-07
+posts:
+  youtube: https://www.youtube.com/watch?v=oVvy3N6JGhE
+  tiktok: https://www.tiktok.com/@smallbizacqs/video/7725830871445474590
+added: 2026-12-10
